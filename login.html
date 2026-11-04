@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Crypto Coin</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <style>
+        @layer base {
+            html,
+            body {
+                margin: 0;
+                padding: 0;
+            }
+            body {
+                overscroll-behavior: none;
+            }
+            main>:first-child {
+                margin-top: 0 !important; 
+            }
+            main>:last-child {
+                margin-bottom: 0 !important; 
+            }
+
+        }
+        ::-webkit-scrollbar{
+            display: none;
+        }
+    </style>
+    <script id="tailwind-config">tailwind.config = { "darkMode": "class", "theme": { "extend": { "colors": { "on-tertiary-fixed-variant": "#2f2ebe", "background": "#10131a", "on-tertiary-fixed": "#07006c", "secondary-container": "#00a6e0", "tertiary-fixed": "#e1e0ff", "surface-container-high": "#272a31", "primary-container": "#7c3aed", "on-surface-variant": "#ccc3d8", "on-secondary-fixed": "#001e2c", "on-primary-container": "#ede0ff", "surface-tint": "#d2bbff", "surface-container-low": "#191c22", "on-error-container": "#ffdad6", "inverse-primary": "#732ee4", "secondary": "#7bd0ff", "surface": "#10131a", "on-error": "#690005", "tertiary-fixed-dim": "#c0c1ff", "tertiary-container": "#5254df", "surface-container-highest": "#32353c", "inverse-on-surface": "#2e3037", "on-secondary-fixed-variant": "#004c69", "primary": "#d2bbff", "on-background": "#e1e2eb", "on-secondary-container": "#00374d", "outline": "#958da1", "error-container": "#93000a", "on-tertiary": "#1000a9", "surface-container-lowest": "#0b0e14", "error": "#ffb4ab", "secondary-fixed-dim": "#7bd0ff", "on-primary-fixed-variant": "#5a00c6", "surface-dim": "#10131a", "inverse-surface": "#e1e2eb", "surface-variant": "#32353c", "on-tertiary-container": "#e5e3ff", "on-primary-fixed": "#25005a", "primary-fixed": "#eaddff", "surface-container": "#1d2026", "on-secondary": "#00354a", "outline-variant": "#4a4455", "on-surface": "#e1e2eb", "tertiary": "#c0c1ff", "primary-fixed-dim": "#d2bbff", "secondary-fixed": "#c4e7ff", "on-primary": "#3f008e", "surface-bright": "#363940" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-lg": "1.25rem", "space-sm": "0.5rem", "space-md": "0.75rem", "space-xs": "0.25rem", "gutter-desktop": "1rem", "margin-desktop": "2rem", "gutter": "0.75rem", "space-xl": "2rem", "margin": "1rem" }, "fontFamily": { "headline-sm": ["Inter"], "headline-xl-mobile": ["Inter"], "headline-lg-mobile": ["Inter"], "body-lg": ["Inter"], "metric-lg": ["JetBrains Mono"], "headline-xl": ["Inter"], "headline-md": ["Inter"], "metric-md": ["JetBrains Mono"], "body-md": ["Inter"], "label-caps": ["Inter"], "body-sm": ["Inter"], "headline-lg": ["Inter"], "metric-sm": ["JetBrains Mono"] }, "fontSize": { "headline-sm": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600" }], "headline-xl-mobile": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-lg-mobile": ["22px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "metric-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "metric-md": ["16px", { "lineHeight": "22px", "letterSpacing": "-0.01em", "fontWeight": "500" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "label-caps": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }], "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "metric-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0em", "fontWeight": "500" }] } } } };</script>
+
+</head>
+<body  class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col justify-between selection:bg-primary-container selection:text-on-primary-container">
+    <div class="fixed inset-0 pointer-events-none bg-[radial-gradient(ellipse_80%_50%_at_50%_-15%,rgba(124,58,237,0.18),rgba(16,19,26,0))] z-0"></div>
+    <div class="fixed inset-0 pointer-events-none opacity-20 bg-[linear-gradient(to_right,rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:32px_32px] z-0"></div>
+    <header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)] ">
+        <div class="h-16 w-full px-gutter-desktop max-w-7xl mx-auto flex items-center justify-between gap-space-md">
+            <div class="flex flex-col items-start gap-0.5">
+                <span class="font-headline-sm text-headline-sm text-on-surface tracking-tight uppercase leading-none">Crypto
+                    Planet
+                </span>
+                <span class="font-metric-sm text-metric-sm text-primary leading-none mt-1 tracking-wider">TRADER
+                    PORTAL
+                </span>
+            </div>
+            <div class="hidden md:flex items-center gap-space-sm bg-surface-container-lowest px-space-md py-1.5 rounded-full">
+                <span class="font-metric-sm text-metric-sm text-on-surface-variant leading-none tracking-wider">NYC4 Gateway Online • 256-bit TLS</span>
+            </div>
+            <div class="flex items-center gap-space-sm">
+                <nav class="hidden lg:flex items-center bg-surface-container-low py-1 px-space-xs rounded-lg">
+                    <a class="hidden lg:flex px-space-sm py-1 font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-DEFAULT"
+                        data-path="market-overview" href="#">Market Overview
+                    </a>
+                    <a class="hidden lg:flex px-space-sm py-1 font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-DEFAULT"
+                        data-path="admin-portal" href="#">Admin Portal
+                    </a>
+                </nav>
+                <div class="flex items-center gap-space-xs bg-surface-container-low px-space-sm py-1 rounded-DEFAULT text-on-surface-variant hover:text-on-surface cursor-pointer">
+                    <span class="hidden material-symbols-outlined text-[16px]">language</span>
+                    <span class="font-metric-sm text-metric-sm">EN / USD</span>
+                    <span class=" hidden material-symbols-outlined text-[14px]">expand_more</span>
+                </div>
+                <a class="hidden sm:flex font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors px-space-xs py-1"
+                    data-path="support" href="#">Help &amp; Support
+                </a>
+                <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-on-primary text-[18px]">person</span>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="relative z-10 w-full pt-16 flex-1 flex flex-col items-center justify-center bg-transparent">
+        <div class="flex flex-col items-center justify-center w-full py-space-xl px-gutter-desktop">
+            <div class="w-full max-w-6xl mx-auto flex flex-col lg:flex-row gap-space-lg items-stretch justify-center relative">
+                <div class="absolute -top-12 -left-12 w-96 h-96 rounded-full bg-primary-container/10 blur-3xl pointer-events-none -z-10"></div>
+                <div class="absolute -bottom-12 -right-12 w-96 h-96 rounded-full bg-secondary-container/10 blur-3xl pointer-events-none -z-10"></div>
+                <div class="w-full lg:w-5/12 flex flex-col justify-between p-space-xl bg-surface-container-low/80 backdrop-blur-md rounded-xl shadow-xl relative overflow-hidden">
+                    <div class="flex flex-col gap-space-lg relative z-10 ">
+                        <div class=" inline-flex items-center gap-space-xs self-start px-space-sm py-1 rounded-full bg-surface-container-high text-secondary">
+                            <span class="inline-block w-1.5 h-1.5 rounded-full bg-secondary shadow-sm"></span>
+                            <span class="font-label-caps text-label-caps tracking-widest  uppercase">INSTITUTIONAL &amp; RETAIL GATEWAY • v4.12</span>
+                        </div>
+                        <div class=" flex flex-col gap-space-xs">
+                            <h1 class="font-headline-lg text-headline-lg text-on-surface leading-tight tracking-tight">
+                                Trade with Deep Liquidity &amp; Zero Latency
+                            </h1>
+                            <p class="font-body-md text-body-md text-on-surface-variant">
+                                Connect to tier-1 unified order books, sovereign cold-vault custody, and deterministic ultra-low-latency execution pipes.
+                            </p>
+                        </div>
+                        <div class="flex flex-col gap-space-md pt-space-xs">
+                            <div class="flex items-start gap-space-md bg-surface-container/60 p-space-md rounded-lg hover:bg-surface-container-high transition-colors">
+                                <div class="w-9 h-9 rounded-lg bg-primary-container/20 text-primary flex items-center justify-center shrink-0 shadow-sm">
+                                    <img src="./img/Slow Mode.png" alt="">
+                                </div>
+                                <div class="flex flex-col">
+                                    <span class="font-headline-sm text-headline-sm text-on-surface"> 
+                                        184+ Verified Markets   
+                                    </span>
+                                    <span class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                                        Sub-millisecond execution tick-to-trade on all spot & perpetual pairs with deterministic risk checks.
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-space-md bg-surface-container/60 p-space-md rounded-lg hover:bg-surface-container-high transition-colors">
+                                <div class="w-9 h-9 rounded-lg bg-primary-container/20 text-primary flex items-center justify-center shrink-0 shadow-sm">
+                                    <img src="./img/Bank.png" alt="">
+                                </div>
+                                <div class="flex flex-col">
+                                    <span class="font-headline-sm text-headline-sm text-on-surface">
+                                        100% Reserve Backing
+                                    </span>
+                                    <span class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                                        Live cryptographic Merkle tree audit proofs verified every 10 minutes on public ledgers.
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-space-md bg-surface-container/60 p-space-md rounded-lg hover:bg-surface-container-high transition-colors">
+                                <div class="w-9 h-9 rounded-lg bg-primary-container/20 text-primary flex items-center justify-center shrink-0 shadow-sm">
+                                    <img src="./img/Verified.png" alt="">
+                                </div>
+                                <div class="flex flex-col">
+                                    <span class="font-headline-sm text-headline-sm text-on-surface">
+                                        MPC Hardware Vaults
+                                    </span>
+                                    <span class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                                        Institutional custody protected by Fireblocks multi-party computation and SOC-2 Type II standards.
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-space-xs pt-space-xs">
+                            <div class="flex items-center justify-between">
+                                <span class="font-label-caps text-label-caps text-slate-400 uppercase text-outline tracking-wider">
+                                    LIVE LIQUIDITY FEEDS
+                                </span>
+                                <span class="flex items-center gap-1 text-secondary">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+                                    Streaming 12ms
+                                </span>
+                            </div>
+                            <div class=" grid grid-cols-3 gap-space-xs">
+                                <div class="flex flex-col justify-between bg-surface-container-lowest p-space-sm rounded-lg">
+                                    <div class=" flex items-center justify-between">
+                                        <span class="text-metric-sm font-metric-sm text-on-surface">B</span>
+                                        <span class="text-metric-sm font-metric-sm text-secondary">+2.5%</span>
+                                    </div>
+                                    <span class="font-metric-md text-metric-md text-on-surface font-semibold mt-1">$2480.50</span> 
+                                    <svg class="w-full h-5 text-secondary " fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 100 24">
+                                        <polyline points="0,20 18,16 35,18 52,10 70,12 88,4 100,2"></polyline>
+                                    </svg>
+                                </div>
+                                <div class="flex flex-col justify-between bg-surface-container-lowest p-space-sm rounded-lg">
+                                    <div class=" flex items-center justify-between">
+                                        <span class="text-metric-sm font-metric-sm text-on-surface">T</span>
+                                        <span class="text-metric-sm font-metric-sm text-red-600">-1.2%</span>
+                                    </div>
+                                    <span class="font-metric-md text-metric-md text-on-surface font-semibold mt-1">$1850.25</span>
+                                    <svg class="w-full h-5 text-secondary " fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 100 24">
+                                        <polyline points="0,20 18,16 35,18 52,10 70,12 88,4 100,2" ></polyline>
+                                    </svg>
+                                </div>
+                                <div class="flex flex-col justify-between bg-surface-container-lowest p-space-sm rounded-lg">
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-metric-sm font-metric-sm text-on-surface">C</span>
+                                        <span class="text-metric-sm font-metric-sm text-secondary">+0.8%</span>
+                                    </div>
+                                    <span class="font-metric-md text-metric-md text-on-surface font-semibold mt-1">$1200.75</span>
+                                    <svg class="w-full h-5 text-secondary " fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 100 24">
+                                        <polyline points="0,20 18,16 35,18 52,10 70,12 88,4 100,2"></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" flex items-center gap-space-sm text-on-surface-variant bg-surface-container-lowest rounded-lg p-space-sm mt-space-lg">
+                        <span class="material-symbols-outlined text-secondary text-[18px] shrink-0">lock</span>
+                        <span class="text-metric-sm font-metric-sm leading-snug">
+                            Anti-Spoof Advisory: Ensure URL matches
+                            <strong class="text-on-surface">file:///c%3A/Users/AD/Contacts/sanpham/admin/dashboard.html</strong>
+                            with valid EV SSL.
+                        </span>
+                    </div>
+                </div>
+                <div class="flex flex-col justify-between w-full lg:w-7/12 bg-surface-container/90 rounded-xl p-space-xl">
+                    <div>
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-space-sm justify-between">
+                            <div class="flex flex-col">
+                                <span class=" text-primary font-label-caps text-label-caps uppercase tracking-widest">Secure Session Auth</span>
+                                <h1 class="text-on-surface font-headline-md text-headline-md mt-1">
+                                    Trader Portal Login
+                                </h1>
+                            </div>
+                            <div class="flex items-center bg-surface-container-lowest px-space-sm py-1 rounded-DEFAULT gap-space-xs text-on-surface-variant self-start sm:self-auto">
+                                <img src="./img/Shield .png" alt="Shield" class="w-[9.33px] h-[11.67px] flex items-center">
+                                <div class="flex flex-col">
+                                    <span class="text-outline font-label-caps text-[9px] uppercase tracking-wider leading-none">
+                                        Security Phrase
+                                    </span>
+                                    <span class="font-semibold font-metric-sm text-metric-sm text-primary leading-tight">
+                                        CRYPTO-ALPHA-779
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="mt-1.5 font-body-sm text-body-sm text-on-surface-variant">
+                            Enter your terminal credentials or sign in instantaneously via WebAuthn hardware security keys.
+                        </p>
+                        <div class=" grid grid-cols-3 bg-surface-container-lowest gap-space-xs p-1 rounded-lg mt-space-md"
+                        id="authTab">
+                            <button class=" py-1.5 px-space-xs rounded-DEFAULT font-headline-sm text-body-sm text-on-surface-variant bg-primary-container text-on-primary-container shadow-sm transition-all text-center"
+                            type="button" id="tab-password" onclick="setAuthMethod('password')">
+                                Password &amp; 2FA
+                            </button>
+                            <button class=" py-1.5 px-space-xs rounded-DEFAULT font-headline-sm text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high text-center transition-all"
+                            type="button" id="tab-passkey" onclick="setAuthMethod('passkey')">
+                                Passkey / FIDO2
+                            </button>
+                            <button class=" py-1.5 px-space-xs rounded-DEFAULT font-headline-sm text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high text-center transition-all"
+                            type="button" id="tab-sso" onclick="setAuthMethod('sso')">
+                                Institutional SSO
+                            </button>
+                        </div>
+                        <form class=" flex flex-col gap-space-md mt-space-md" onsubmit="handleLoginSubmit(event)"> 
+                            <div class="flex flex-col gap-space-md" id="content-password">
+                                <div class="flex flex-col gap-1.5">
+                                    <label class="flex items-center justify-between text-body-sm font-headline-sm text-on-surface">
+                                        <span >Work Email or Trader ID</span>
+                                        <span class="font-metric-sm text-metric-sm text-uotline">Format: ID-###### or user@firm.com</span>
+                                    </label>
+                                    <div class="relative flex items-center">
+                                        <span class="material-symbols-outlined absolute left-3 text-outline text-[18px] pointer-events-none" >badge</span>
+                                        <input class="w-full h-10 bg-surface-container-lowest pl-10 pr-space-md rounded-lg text-on-surface font-body-md text-body-md placeholder:text-outline/60 
+                                        focus:outline-none focus:ring-1 focus:ring-primary shadow-sm" placeholder="trader.alpha@fund.capital" type="text"
+                                        name="traderId" id="trader-id" required="">
+                                    </div>
+                                </div>
+                                <div class="flex flex-col gap-1.5">
+                                    <div class="flex items-center justify-between">
+                                        <label class="text-body-sm font-headline-sm text-on-surface" 
+                                        for="trader-password">Password</label>
+                                        <a class="text-body-sm text-primary font-body-sm transition-colors hover:text-primary-fixed" href="#"> Forgot Password?</a>
+                                    </div>
+                                    <div class="relative flex items-center">
+                                        <span class="material-symbols-outlined absolute left-3 text-outline text-[18px] pointer-events-none" >lock</span>
+                                        <input class="w-full h-10 bg-surface-container-lowest pl-10 pr-10 rounded-lg text-on-surface font-metric-md text-metric-md 
+                                        placeholder:text-outline/60 focus:outline-none focus:ring-1 focus:ring-primary shadow-sm" 
+                                        placeholder="••••••••••••••••" name="password" type="password" id="trader-password" required="">
+                                        <button aria-label="Toggle password visibility" class="absolute right-2.5 p-1 text-outline hover:text-on-surface transition-colors focus:outline-none
+                                        " type="button" onclick="togglePasswordVisibility()">
+                                            <span id="eye-icon" class="material-symbols-outlined text-[18px]">visibility</span>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between gap-space-sm pt-0.5">
+                                    <label class="flex items-center gap-space-xs cursor-pointer select-none">
+                                        <input class="w-4 h-4 rounded-DEFAULT bg-surface-container-high text-primary-container focus:ring-primary focus:ring-1 transition-colors" id="trusted-workstation" type="checkbox" />
+                                        <span class="font-body-sm text-body-sm text-on-surface-variant">Remember trusted workstation (30 days)</span>
+                                    </label>
+                                    <div class="group relative flex items-center">
+                                        <span class="material-symbols-outlined text-outline hover:text-on-surface text-[16px] cursor-help">info</span>
+                                        <div class="absolute right-0 bottom-6 hidden group-hover:flex w-64 p-space-sm bg-surface-container-highest text-on-surface rounded-lg shadow-xl font-body-sm text-body-sm z-30">
+                                            Binds authentication tokens to your current hardware fingerprint &amp;static ASN CIDR block.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-space-sm p-space-sm rounded-lg bg-surface-container-low text-on-surface-variant">
+                                    <span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">verified_user</span>
+                                    <p class="font-body-sm text-body-sm leading-snug">
+                                        <strong class="text-on-surface">2FA Enforcement:</strong>
+                                        Hardware YubiKey or TOTP authenticator token is verified automatically after password check.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="hidden flex-col gap-space-md py-space-sm" id="content-passkey">
+                                <div class="flex flex-col items-center justify-center p-space-lg rounded-xl bg-surface-container-lowest text-center gap-space-sm">
+                                    <div class="w-[14px] h-[14px] rounded-lg bg-primary-container/20 text-primary flex items-center justify-center shadow-lg">
+                                        <span class="material-symbols-outlined text-[12px]">fingerprint</span>
+                                    </div>
+                                    <div class="flex flex-col gap-space-xs">
+                                        <span class="font-headline-sm text-headline-sm">Biometric or YubiKey Touch</span>
+                                        <span class="font-body-sm text-body-sm max-w-sm mt-1">Authenticate using Apple Touch ID, Windows Hello, or 
+                                            an insertable FIDO2 security token with zero phishing risk.</span>
+                                    </div>
+                                    <button class="flex items-center gap-space-xs px-space-md py-1.5 rounded-DEFAULT bg-primary-container 
+                                    hover:bg-inverse-primary text-on-primary-container font-headline-sm text-headline-sm shadow-md hover:shadow-xl transition-all"
+                                    type="button" onclick="simulateHardwareAuth()" id="btn-hardware-trigger">
+                                        <span class="material-symbols-outlined text-primary text-[18px]">key</span>
+                                        <span class="font-headline-sm text-headline-sm text-primary mt-1">Security Key</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="hidden flex-col gap-space-md py-space-sm" id="content-sso">
+                                <div class="font-headline-sm text-headline-sm text-on-surface">Corporate Identity Provider</div>
+                                <div class="grid grid-cols-3 gap-space-xs">
+                                    <button class="flex flex-col items-center justify-center gap-space-xs p-space-md rounded-lg bg-surface-container hover:bg-surface-container-high">
+                                        <span class="material-symbols-outlined text-secondary text-[22px]">corporate_fare</span>
+                                        <span>Okta SSO</span>                                                                                                                                       
+                                    </button>                                                                       
+                                    <button class="flex flex-col items-center justify-center gap-space-xs p-space-md rounded-lg bg-surface-container hover:bg-surface-container-high">
+                                        <span class="material-symbols-outlined text-primary text-[22px]">cloud</span>
+                                        <span>Azure AD</span>
+                                    </button>
+                                    <button class="flex flex-col items-center justify-center gap-space-xs p-space-md rounded-lg bg-surface-container hover:bg-surface-container-high">
+                                        <span class="material-symbols-outlined text-on-surface text-[22px]">domain</span>
+                                        <span>PingFederate</span>
+                                    </button>
+                                </div>
+
+                            </div>
+                            <button class="w-full h-11 rounded-DEFAULT bg-primary-container hover:bg-inverse-primary text-on-primary-container font-headline-sm text-headline-sm flex items-center 
+                            justify-center gap-space-xs shadow-md hover:shadow-xl transition-all"type="submit" id="btn-submit">
+                                <span>Sign In to Terminal</span>
+                                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                            </button>
+                    </form>
+                    </div>
+                    <div class="relative flex items-center justify-center my-space-md">
+                        <div class="w-full h-px bg-surface-container-highest"></div>
+                        <span class="absolute px-space-sm bg-surface-container font-label-caps text-label-caps text-outline uppercase tracking-wider">
+                            OR CONNECT VIA HARDWARE KEY
+                        </span>
+                    </div>
+                    <button class="w-full h-11 rounded-DEFAULT bg-surface-container-lowest hover:bg-surface-container-high 
+                    text-on-surface font-headline-sm text-headline-sm flex items-center justify-center gap-space-xs shadow-md hover:shadow-xl transition-all"
+                    onclick="setAuthMethod('passkey')" type="button">
+                        <span class="material-symbols-outlined text-[18px] text-primary">fingerprint</span>
+                        <span>Fast WebAuthn Biometric / FIDO2 Passkey</span>
+                    </button>
+                    <div class="flex flex-col gap-space-sm pt-space-lg mt-auto">
+                        <div class="flex flex-col sm:flex-row items-center justify-between text-center sm:text-left gap-1.5">
+                            <span class="font-body-sm text-body-sm text-on-surface-variant">New to Crypto Planet?</span>
+                            <a class="font-headline-sm text-body-sm text-primary hover:text-primary-fixed transition-colors flex items-center gap-1"
+                                href="#">
+                                Create an institutional or trader account
+                                <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-center gap-space-xs font-metric-sm text-metric-sm text-outline pt-space-xs">
+                            <span class="material-symbols-outlined text-[14px] text-secondary">cloud_done</span>
+                            <span class="font-body-sm text-body-sm text-on-surface-variant"> Protected by Cloudflare Magic Transit &amp; Dedicated HSM Hardware Enclave</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-gray-800 p-4 text-center text-white">
+        &copy; 2026 Crypto Coin. All rights reserved.
+    </footer>
+    <script src="./script.js"></script>
+</body>
+</html>

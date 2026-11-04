@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Coin</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <style type="text/tailwindcss">
+        @theme {
+            --animate-marquee: marquee 15s linear infinite;
+
+            @keyframes marquee {
+                from { transform: translateX(0%); }
+                to { transform: translateX(-50%); }
+            }
+        }
+    </style>
+
+</head>
+<body class="bg-gray-900 font-sans">
+    <header class="flex w-full h-16 text-white border-b border-gray-700 bg-gray-800">
+        <div class="logo font-bold text-xl bg-gray-800 w-[220px] h-full flex  justify-center items-center border-r border-gray-600 shrink-0"> 
+            <div class="div">Crypto Coin</div>
+        </div>
+        <div class="flex w-full h-full justify-between items-center gap-4 px-6 ">
+        <div class="nav-links border border-gray-600 rounded-lg px-3 py-1.5 bg-gray-900/50 shrink-0">
+            <input class="w-[300px]" type="search" placeholder="Search market, tx hashes, accounts..."> </input>
+        </div>
+        <div class="flex flex-1 gap-3 items-center bg-black px-3 h-9 rounded-lg min-w-0 max-w-2xl mx-4 overflow-hidden">
+            <div class="w-full overflow-hidden">
+                <div class="flex shrink-0 animate-marquee hover:[animation-play-state:paused] gap-2 w-max">
+                    <div class=" flex gap-6 whitespace-nowrap">
+                        <div class="flex gap-1.5">
+                            <span class="font-bold">B</span>
+                            <span class="text-green-500 font-bold">$2480.50</span>
+                            <span class="text-green-500 font-bold">+2.5%</span>
+                        </div>
+                        <div class="flex gap-1.5">
+                            <span class="font-bold">T</span>
+                            <span class="text-red-500 font-bold ">$1850.25</span>
+                            <span class="text-red-500 font-bold">-1.2%</span>
+                        </div><div class="flex gap-1.5">
+                            <span class="font-bold">C</span>
+                            <span class="text-green-500 font-bold">$1200.75</span>
+                            <span class="text-green-500 font-bold">+0.8%</span>
+                        </div>
+                        <div class="flex gap-1.5">
+                            <span class="font-bold">X</span>
+                            <span class="text-red-500 font-bold">$950.00</span>
+                            <span class="text-red-500 font-bold">-0.5%</span>
+                        </div>
+                    </div>
+                    <div class="flex gap-6 pr-2.5 whitespace-nowrap" aria-hidden="true">
+                        <div class="flex gap-1.5">
+                            <span class="font-bold">B</span>
+                            <span class="text-green-500 font-bold">$2480.50</span>
+                            <span class="text-green-500 font-bold">+2.5%</span>
+                        </div>
+                        <div class="flex gap-1.5">
+                            <span class="font-bold">T</span>
+                            <span class="text-red-500 font-bold">$1850.25</span>
+                            <span class="text-red-500 font-bold">-1.2%</span>
+                        </div>
+                        <div class="flex gap-1.5">
+                            <span class="font-bold">C</span>
+                            <span class="text-green-500 font-bold">$1200.75</span>
+                            <span class="text-green-500 font-bold">+0.8%</span>
+                        </div>
+                        <div class="flex gap-1.5">
+                            <span class="font-bold">X</span>
+                            <span class="text-red-500 font-bold">$950.00</span>
+                            <span class="text-red-500 font-bold">-0.5%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+            <div class="flex  items-center shrink-0">
+                <div class="flex gap-1 bg-black items-center px-2 h-9 rounded-lg shrink-0 text-sm ">
+                    <button  class=" role-btn text-white px-2.5 py-1 bg-[#7853f6] shadow-lg rounded ">Admin</button>
+                    <button  class=" role-btn text-white px-2.5 py-1 hover:bg-[#7853f6] hover:underline hover:shadow-lg rounded ">Trader</button>
+                    <button  class=" role-btn text-white px-2.5 py-1 hover:bg-[#7853f6] hover:underline hover:shadow-lg rounded ">Viewer</button>
+                </div>
+                <div class="shrink-0 flex px-4 items-center">
+                    <button class="bg-gray-900 hover:bg-gray-700 text-white font-bold py-2 px-4 rounded">USD / EN</button>
+                </div><div class="avatar flex gap-2 pl-3">
+                    <img src="./inbox.png" alt="inbox" class="w-10 h-10 rounded-full">
+                    <img src="./notification.png" alt="notification" class="w-10 h-10 rounded-full">
+                </div>
+            </div>
+        </div>
+    </header>
+    <nav></nav>
+    <main></main>
+    
+</html>
