@@ -49,6 +49,7 @@
                 </span>
             </div>
             <div class="hidden md:flex items-center gap-space-sm bg-surface-container-lowest px-space-md py-1.5 rounded-full">
+                <span class="material-symbols-outlined text-secondary text-[16px]">verified_user</span>
                 <span class="font-metric-sm text-metric-sm text-on-surface-variant leading-none tracking-wider">NYC4 Gateway Online • 256-bit TLS</span>
             </div>
             <div class="flex items-center gap-space-sm">
@@ -350,9 +351,23 @@
             </div>
         </div>
     </main>
-    <footer class="bg-gray-800 p-4 text-center text-white">
-        &copy; 2026 Crypto Coin. All rights reserved.
-        Nguyễn Thành An
+    <footer class="relative z-10 w-full bg-surface-container-lowest/80 backdrop-blur-md py-space-md shadow-[0_-1px_8px_rgba(0,0,0,0.4)]">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-space-md px-gutter-desktop max-w-7xl mx-auto">
+            <div class=" flex items-center gap-space-xs font-metric-sm text-metric-sm text-on-surface-variant text-metric-sm">
+                <span class="material-symbols-outlined text-primary text-[16px]">security</span>
+                <span>ISO/IEC 27001 &amp; SOC-2 Type II Certified Vault Protocol</span>
+            </div>
+            <nav class="flex flex-wrap items-center justify-center gap-space-md">
+                <a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Privacy Policy</a>
+                <a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Terms of Service</a>
+                <a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Security Verification</a>
+                <a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Risk Disclosure</a> 
+            </nav>
+            <div class="flex items-center gap-space-sm font-metric-sm text-metric-sm text-on-surface-variant">
+                <span class="material-symbols-outlined text-primary text-[16px]">copyright</span>
+                <span class="font-metric-sm text-metric-sm text-outline">2026 Crypto Planet, Inc. All rights reserved.</span>
+            </div>
+        </div>
     </footer>
     <script src="./script.js"></script>
 </body>
