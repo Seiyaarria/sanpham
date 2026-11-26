@@ -61,18 +61,53 @@
             }, 2500);
         }, 1500);
     }
-    function handleLoginSubmit(event) {
-        event.preventDefault();
-        const submitBtn = document.getElementById('btn-submit');
-        if (!submitBtn) return;
-        const originalText = submitBtn.innerHTML;
-        submitBtn.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span><span>Verifying TLS Session & Cryptographic Token...</span>';
-        submitBtn.disabled = true;
-        setTimeout(() => {
-            submitBtn.innerHTML = '<span class="material-symbols-outlined text-[18px] text-secondary">verified</span><span> Session Granted. Loading Terminal...</span>';
-            setTimeout(() => {
-                submitBtn.innerHTML = originalText;
-                submitBtn.disabled = false;
-            }, 2000);
-        }, 1400);
+    
+function handleLoginSubmit(event) {
+    event.preventDefault();
+    const email = document.getElementById("trader-id").value.trim();
+    const password = document.getElementById("trader-password").value;
+
+    const users = [
+        {
+            email: "admin@cryptoplanet.com",
+            password: "admin123",
+            role: "admin"
+        },
+        {
+            email: "trader@cryptoplanet.com",
+            password: "trader123",
+            role: "trader"
+        },
+        {
+            email: "viewer@cryptoplanet.com",
+            password: "viewer123",
+            role: "viewer"
+        }
+    ];
+
+    const user = users.find(u =>
+        u.email.toLowerCase() === email.toLowerCase() &&
+        u.password === password
+    );
+
+    if (!user) {
+        alert("Email hoặc mật khẩu không chính xác!");
+        return;
     }
+
+    sessionStorage.setItem("currentUser", JSON.stringify({
+        email: user.email,
+        role: user.role
+    }));
+
+    // Chuyển trang theo quyền
+    if (user.role === "admin") {
+        window.location.href = "./admin/dashboard.html";
+    } 
+    else if (user.role === "trader") {
+        window.location.href = "./trader/dashboard.html";
+    } 
+    else if (user.role === "viewer") {
+        window.location.href = "./viewer/dashboard.html";
+    }
+}

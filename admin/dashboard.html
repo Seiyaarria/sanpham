@@ -1,15 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Crypto Coin</title>
-    <script src="https://tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-        rel="stylesheet" />
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap"
         rel="stylesheet" />
@@ -187,8 +182,7 @@
 </head>
 
 <body class="bg-surface-container-lowest font-body-md text-on-surface text-body-md antialiased">
-    <aside
-        class="fixed left-0 top-0 bottom-0 w-64 bg-surface-container-low border-r border-outline-variant/30 flex flex-col justify-between z-50">
+    <aside class="fixed left-0 top-0 bottom-0 w-64 bg-surface-container-low border-r border-outline-variant/30 flex flex-col justify-between z-50">
         <div class="flex flex-col">
             <div class="flex items-center h-16 px-space-lg gap-space-sm border-b border-outline-variant/20">
                 <img src="./logo.jpeg" alt="Crypto Coin Logo" class="w-8 h-8 rounded-full">
@@ -214,7 +208,7 @@
                     </a>
                 </nav>
             </div>
-            <div class="gap-1 px-space-lg py-space-md  border-t border-outline-variant/20">
+            <div class="gap-1 px-space-lg py-space-md border-t border-outline-variant/20">
                 <div class="font-label-caps text-label-caps text-on-surface-variant"> INSTITUTIONAL &amp; ADMIN</div>
                 <nav class="flex flex-col gap-1 mt-1">
                     <a href=""
@@ -246,10 +240,10 @@
         </div>
     </aside>
     <div class="pl-64">
-        <header class="ml-64 flex w-[calc(100%-16rem)] h-16 text-white border-b border-gray-700 bg-gray-800">
-            <div class="flex w-full h-full justify-between items-center gap-4 px-6 ">
+        <header class="flex w-full h-16 text-white border-b border-gray-700 bg-gray-800 min-w-0">
+            <div class="flex w-full h-full justify-between items-center gap-4 px-6 min-w-0">
                 <div class="nav-links border border-gray-600 rounded-lg px-3 py-1.5 bg-gray-900/50 shrink-0">
-                    <input class="w-[300px]" type="search" placeholder="Search market, tx hashes, accounts..."> </input>
+                    <input class="w-[300px] bg-transparent outline-none" type="search" placeholder="Search market, tx hashes, accounts...">
                 </div>
                 <div class="flex flex-1 gap-3 items-center bg-black px-3 h-9 rounded-lg min-w-0 max-w-2xl mx-4 overflow-hidden">
                     <div class="w-full overflow-hidden">
@@ -323,7 +317,7 @@
         <main class="relative pt-16 bg-surface-container-lowest min-h-screen">
             <div class="flex flex-col w-full">
                 <div class="flex flex-col lg:flex-row bg-surface-container-lowest gap-gutter-desktop p-margin-desktop">
-                    <aside class="flex flex-col bg-surface-container-low w-full lg:w-60 flex-shrink-0 p-space-md gap-space-sm rounded-xl shadow-xl">
+                    <aside class="flex flex-col bg-surface-container-low w-full lg:w-60 lg:min-h-[calc(100vh-8rem)] flex-shrink-0 p-space-md gap-space-sm rounded-xl shadow-xl">
                         <div class="flex items-center justify-between pb-space-sm p-space-sm rounded-lg mb-space-xs bg-surface-container/40">
                             <div class="flex items-center gap-space-xs">
                                 <span class="rounded-full bg-secondary w-2 h-2"></span>
@@ -336,65 +330,542 @@
                                 <span class="material-symbols-outlined text-[18px]">space_dashboard</span>
                                 System Overview
                             </a>
-                            <a href="" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary hover:font-headline-sm hover:shadow-sm rounded-lg transition-all flex items-center">
+                            <a href="#" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary transition-colors duration-200 hover:shadow-sm rounded-lg flex items-center">
                                 <span class="material-symbols-outlined text-[18px]">group</span>
                                 User Directory
                             </a>
-                            <a href="" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary hover:font-headline-sm hover:shadow-sm rounded-lg transition-all flex items-center">
+                            <a href="#" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary transition-colors duration-200 hover:shadow-sm rounded-lg flex items-center">
                                 <span class="material-symbols-outlined text-[18px]">swap_horiz</span>
                                 Transactions
                             </a>
-                            <a href=""  class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary hover:font-headline-sm hover:shadow-sm rounded-lg transition-all flex items-center">
+                            <a href="#" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary transition-colors duration-200 hover:shadow-sm rounded-lg flex items-center">
                                 <span class="material-symbols-outlined text-[18px]">token</span>
                                 Crypto Assets
                             </a>
-                            <a href="" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary hover:font-headline-sm hover:shadow-sm rounded-lg transition-all flex items-center">
+                            <a href="#" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary transition-colors duration-200 hover:shadow-sm rounded-lg flex items-center">
                                 <span class="material-symbols-outlined text-[18px]">currency_exchange</span>
                                 Trading Pairs
                             </a>
-                            <a href="" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary hover:font-headline-sm hover:shadow-sm rounded-lg transition-all flex items-center">
+                            <a href="#" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary transition-colors duration-200 hover:shadow-sm rounded-lg flex items-center">
                                 <span class="material-symbols-outlined text-[18px]">monitoring</span>
                                 Reports &amp; Analytics
                             </a>
-                            <a href="" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary hover:font-headline-sm hover:shadow-sm rounded-lg transition-all flex items-center">
+                            <a href="#" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary transition-colors duration-200 hover:shadow-sm rounded-lg flex items-center">
                                 <span class="material-symbols-outlined text-[18px]">notifications_active</span>
                                 Notifications &amp; Push
                             </a>
-                            <a href="" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary hover:font-headline-sm hover:shadow-sm rounded-lg transition-all flex items-center">
+                            <a href="#" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary transition-colors duration-200 hover:shadow-sm rounded-lg flex items-center">
                                 <span class="material-symbols-outlined text-[18px]">support_agent</span>
                                 Support Desk
                             </a>
-                            <a href="" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary hover:font-headline-sm hover:shadow-sm rounded-lg transition-all flex items-center">
+                            <a href="#" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary transition-colors duration-200 hover:shadow-sm rounded-lg flex items-center">
                                 <span class="material-symbols-outlined text-[18px]">shield</span>
                                 Security &amp; KYC
                             </a>
-                            <a href="" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary hover:font-headline-sm hover:shadow-sm rounded-lg transition-all flex items-center">
+                            <a href="#" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary transition-colors duration-200 hover:shadow-sm rounded-lg flex items-center">
                                 <span class="material-symbols-outlined text-[18px]">terminal</span>
                                 API &amp; Endpoints
                             </a>
-                            <a href="" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary hover:font-headline-sm hover:shadow-sm rounded-lg transition-all flex items-center">
+                            <a href="#" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary transition-colors duration-200 hover:shadow-sm rounded-lg flex items-center">
                                 <span class="material-symbols-outlined text-[18px]">account_balance</span>
                                 Treasury Vaults
                             </a>
-                            <a href="" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary hover:font-headline-sm hover:shadow-sm rounded-lg transition-all flex items-center">
+                            <a href="#" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary transition-colors duration-200 hover:shadow-sm rounded-lg flex items-center">
                                 <span class="material-symbols-outlined text-[18px]">percent</span>
                                 Fee Schedules
                             </a>
-                            <a href="" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary hover:font-headline-sm hover:shadow-sm rounded-lg transition-all flex items-center">
+                            <a href="#" class="gap-space-sm px-space-sm py-2 hover:bg-primary-container hover:text-on-primary transition-colors duration-200 hover:shadow-sm rounded-lg flex items-center">
                                 <span class="material-symbols-outlined text-[18px]">campaign</span>
                                 Campaigns &amp; Bonus
                             </a>
                         </nav>
-                        <div>
-                            <div class=""></div>
-                            <div class=""></div>
-                            <span class=""></span>
+                        <div class="mt-auto bg-surface-container p-space-sm pt-space-md flex flex-col gap-1">
+                            <div class="flex justify-between items-center">
+                                <span class="font-label-caps text-label-caps">CORE ENGINE</span>
+                                <span class="font-label-caps uppercase text-label-caps text-secondary font-bold">match-01</span>
+                            </div>
+                            <div class="w-full bg-surface-container-highest h-1 rounded overflow-hidden">
+                                <div class="bg-secondary w-[94%] h-full"></div>
+                            </div>
+                            <span class="font-body-sm text-body-sm">
+                                <span></span>248k TPS peak
+                            </span>
                         </div>
                     </aside>
+                    <div class="flex-1 flex flex-col gap-space-lg min-w-0">
+                        <header class="bg-surface-container-low flex flex-col justify-between p-space-md rounded-xl md:flex-row">
+                            <div class=" flex flex-wrap gap-space-sm items-center">
+                                <div class="flex items-center bg-surface-container gap-space-xs px-space-sm py-1.5 rounded-lg shadow-sm ">
+                                    <span class="relative flex h-2 w-2">
+                                        <span class="absolute inline-flex w-full h-full rounded-full bg-secondary opacity-75 animate-ping"></span>
+                                        <span class="relative inline-flex rounded-full bg-secondary w-2 h-2"></span>
+                                    </span>
+                                    <span class="text-label-caps font-label-caps font-semibold tracking-wider">ALL SYSTEMS LIVE</span>
+                                    <span class="text-secondary uppercase font-metric-sm text-metric-sm font-bold">99.99%</span>
+                                </div>
+                                <div class=" flex items-center gap-space-xs bg-surface-container px-space-sm py-1.5 rounded-lg shadow-sm ">
+                                    <span class="material-symbols-outlined text-[6px] text-secondary">bolt</span>
+                                    <span class="text-label-caps font-label-caps font-semibold">CIRCUIT BREAKER:</span>
+                                    <span class="text-secondary bg-secondary/20 font-bold text-metric-sm font-metric-sm rounded py-0.5 px-1">NORMAL</span>
+                                </div>
+                                <div class=" hidden xl:flex items-center gap-1 bg-surface-container px-space-sm py-1.5 rounded-lg">
+                                    <span class="material-symbols-outlined text-[16px] text-on-surface-variant">dns</span>
+                                    <span class="font-metric-sm text-metric-sm">MemPool: 1,482 tx</span>
+                                </div>
+                            </div>
+                        </header>
+                        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-space-md">
+                            <div class="bg-surface-container-low p-space-md rounded-xl shadow-md flex flex-col justify-between relative overflow-hidden group hover:bg-surface-container transition-all">
+                                <div class="flex items-center justify-between">
+                                    <span class="uppercase text-label-caps font-label-caps tracking-wider">total users</span>
+                                    <span class="material-symbols-outlined text-primary">people</span>
+                                </div>
+                                <div class="my-space-xs">
+                                    <span class="text-metric-lg font-metric-lg font-bold tracking-tight">1.132.156</span>
+                                    <div class="flex items-center gap-1 mt-0.5">
+                                        <span class="font-metric-sm text-metric-md font-bold flex items-center text-secondary gap-0.5">
+                                            <span class="material-symbols-outlined ">trending_up</span>+12.5%
+                                        </span>
+                                        <span class="text-label-caps font-label-caps">vs last mo</span>
+                                    </div>
+                                </div>
+                                <div class="w-full h-4 mt-1 opacity-70">
+                                    <svg class="w-full h-full text-secondary" preserveaspectratio="none"viewbox="0 0 100 20">
+                                        <path d="M0,15 Q25,18 45,9 T75,8 T100,2" fill="none" stroke="currentColor"stroke-linecap="round" stroke-width="2"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="bg-surface-container-low p-space-md rounded-xl shadow-md flex flex-col justify-between relative overflow-hidden group hover:bg-surface-container transition-all">
+                                <div class="flex items-center justify-between">
+                                    <span class="uppercase text-label-caps font-label-caps tracking-wider">active traders</span>
+                                    <span class="material-symbols-outlined text-secondary">show_chart</span>
+                                </div>
+                                <div class="my-space-xs">
+                                    <span class="text-metric-lg font-metric-lg font-bold tracking-tight">413.156</span>
+                                    <div class="flex items-center gap-1 mt-0.5">
+                                        <span class="font-metric-sm text-metric-md font-bold flex items-center text-secondary gap-0.5">
+                                            <span class="material-symbols-outlined ">trending_up</span>+8.2%
+                                        </span>
+                                        <span class="text-label-caps font-label-caps">DAU/MAU 33%</span>
+                                    </div>
+                                </div>
+                                <div class="w-full h-4 mt-1 opacity-70">
+                                    <svg class="w-full h-full text-secondary" preserveaspectratio="none"viewbox="0 0 100 20">
+                                        <path d="M0,15 Q25,18 45,9 T75,8 T100,2" fill="none" stroke="currentColor"stroke-linecap="round" stroke-width="2"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="bg-surface-container-low p-space-md rounded-xl shadow-md flex flex-col justify-between relative overflow-hidden group hover:bg-surface-container transition-all">
+                                <div class="flex items-center justify-between">
+                                    <span class="uppercase text-label-caps font-label-caps tracking-wider">24h vol (usd)</span>
+                                    <span class="material-symbols-outlined text-primary">paid</span>
+                                </div>
+                                <div class="my-space-xs">
+                                    <span class="text-metric-lg font-metric-lg font-bold tracking-tight">1.132.156</span>
+                                    <div class="flex items-center gap-1 mt-0.5">
+                                        <span class="font-metric-sm text-metric-md font-bold flex items-center text-secondary gap-0.5">
+                                            <span class="material-symbols-outlined ">trending_up</span>+18.5%
+                                        </span>
+                                        <span class="text-label-caps font-label-caps">record high</span>
+                                    </div>
+                                </div>
+                                <div class="w-full h-4 mt-1 opacity-70">
+                                    <svg class="w-full h-full text-primary" preserveaspectratio="none"viewbox="0 0 100 20">
+                                        <path d="M0,15 Q25,18 45,9 T75,8 T100,2" fill="none" stroke="currentColor"stroke-linecap="round" stroke-width="2"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="bg-surface-container-low p-space-md rounded-xl shadow-md flex flex-col justify-between relative overflow-hidden group hover:bg-surface-container transition-all">
+                                <div class="flex items-center justify-between">
+                                    <span class="uppercase text-label-caps font-label-caps tracking-wider">net revenue</span>
+                                    <span class="material-symbols-outlined text-primary">people</span>
+                                </div>
+                                <div class="my-space-xs">
+                                    <span class="text-metric-lg font-metric-lg font-bold tracking-tight">1.132.156</span>
+                                    <div class="flex items-center gap-1 mt-0.5">
+                                        <span class="font-metric-sm text-metric-md font-bold flex items-center text-secondary gap-0.5">
+                                            <span class="material-symbols-outlined ">trending_up</span>+14.1%
+                                        </span>
+                                        <span class="text-label-caps font-label-caps">net taker/maker</span>
+                                    </div>
+                                </div>
+                                <div class="w-full h-4 mt-1 opacity-70">
+                                    <svg class="w-full h-full text-primary" preserveaspectratio="none"viewbox="0 0 100 20">
+                                        <path d="M0,15 Q25,18 45,9 T75,8 T100,2" fill="none" stroke="currentColor"stroke-linecap="round" stroke-width="2"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="bg-surface-container-low p-space-md rounded-xl shadow-md flex flex-col justify-between relative overflow-hidden group hover:bg-surface-container transition-all">
+                                <div class="flex items-center justify-between">
+                                    <span class="font-label-caps font-label-caps uppercase tracking-wider">flagged tx</span>
+                                    <span class="material-symbols-outlined text-error">flag</span>
+                                </div>
+                                <div class="my-space-xs">
+                                    <span class="font-metric-lg text-metric-lg font-bold tracking-tight">14</span>
+                                    <div class="flex gap-1 items-center mt-0.5">
+                                        <button class="font-metric-sm text-metric-sm uppercase bg-red-800 text-red-200 font-bold px-0.5">aml alert</button>
+                                        <div class="font-label-caps text-label-caps text-on-surface-variant "> &gt; 50k req</div>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-1 justify-between">
+                                    <span class="font-body-sm text-body-sm text-on-surface-variant">Manual Queue</span>
+                                    <a href="" class="font-body-sm text-body-sm text-primary">Review →</a>
+                                </div>
+                            </div>
+                            <div class="bg-surface-container-low p-space-md rounded-xl shadow-md flex flex-col justify-between relative overflow-hidden group hover:bg-surface-container transition-all">
+                                <div class="flex items-center justify-between">
+                                    <span class="font-label-caps font-label-caps uppercase tracking-wider">Markets Active</span>
+                                    <span class="material-symbols-outlined text-secondary">tune</span>
+                                </div>
+                                <div class="my-space-xs">
+                                    <span class="font-metric-lg text-metric-lg font-bold tracking-tight">184</span>
+                                    <div class="flex gap-1 items-center mt-0.5">
+                                        <span class="font-label-caps text-label-caps text-secondary">12 Orderbooks 
+                                        </span>
+                                        <span class="font-label-caps text-label-caps">0 halted</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-1 justify-between">
+                                    <span class="font-body-sm text-body-sm text-on-surface-variant">3 Listed Today</span>
+                                    <span class="rounded-full bg-secondary w-2 h-2"></span>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="grid grid-cols-1 gap-space-md lg:grid-cols-12">
+                            <div class="bg-surface-container-low rounded-xl p-[16px] shadow-lg flex flex-col justify-between lg:col-span-7">
+                                <div class="flex flex-col justify-between sm:flex-row gap-space-md mb-space-md">
+                                    <div>
+                                        <div class="flex items-center gap-space-xs">
+                                            <span class="w-2 h-2 bg-primary rounded-full"></span>
+                                            <h1 class="text-headline-sm font-headline-sm font-bold text-on-surface">Exchange Liquidity & Daily Volume</h1>
+                                        </div>
+                                        <p class="text-body-sm font-body-sm text-on-surface">Dual-axis comparative metrics: Spot, Perps, and Orderbook Depth</p>
+                                    </div>
+                                    <div class="flex items-center rounded-lg p-0.5 bg-surface-container">
+                                        <button class="text-label-caps font-label-caps rounded bg-primary-container text-on-primary font-bold px-2 ">Daily</button>
+                                        <button class="text-label-caps font-label-caps rounded text-on-surface-variant hover:text-on-surface px-2 ">Weekly</button>
+                                        <button class="text-label-caps font-label-caps rounded text-on-surface-variant hover:text-on-surface px-2 ">Monthly</button>
+                                    </div>
+                                </div>
+                                <div class="bg-surface-container-lowest/70 w-full h-64 rounded-lg p-space-sm relative flex flex-col justify-between overflow-hidden">
+                                    <div class="absolute bg-surface-container-high/60 inset-x-0 h-px top-1/4"></div>
+                                    <div class="absolute bg-surface-container-high/60 inset-x-0 h-px top-2/4"></div>
+                                    <div class="absolute bg-surface-container-high/60 inset-x-0 h-px top-3/4"></div>
+                                    <svg class=" w-full h-full relative z-10"  viewbox="0 0 600 200" preserveAspectRatio="none">
+                                        <g class="text-primary-container opacity-40">
+                                            <rect fill="currentColor" height="75" rx="2" width="14" x="25" y="110"></rect>
+                                            <rect fill="currentColor" height="95" rx="2" width="14" x="70" y="90"></rect>
+                                            <rect fill="currentColor" height="55" rx="2" width="14" x="115" y="130"></rect>
+                                            <rect fill="currentColor" height="115" rx="2" width="14" x="160" y="70"></rect>
+                                            <rect fill="currentColor" height="80" rx="2" width="14" x="205" y="105"></rect>
+                                            <rect fill="currentColor" height="125" rx="2" width="14" x="250" y="60"></rect>
+                                            <rect fill="currentColor" height="100" rx="2" width="14" x="295" y="85"></rect>
+                                            <rect fill="currentColor" height="140" rx="2" width="14" x="340" y="45"></rect>
+                                            <rect fill="currentColor" height="110" rx="2" width="14" x="385" y="75"></rect>
+                                            <rect fill="currentColor" height="135" rx="2" width="14" x="430" y="50"></rect>
+                                            <rect fill="currentColor" height="155" rx="2" width="14" x="475" y="30"></rect>
+                                            <rect fill="currentColor" height="165" rx="2" width="14" x="520" y="20"></rect>
+                                            <rect fill="currentColor" height="150" rx="2" width="14" x="565" y="35"></rect>
+                                        </g>
+                                    </svg>
+                                    <div class="flex justify-between text-metric-sm font-metric-sm text-on-surface-variant items-center pt-2">
+                                        <span>Nov 01</span> 
+                                        <span>Nov 08</span>
+                                        <span>Nov 15</span>
+                                        <span>Nov 22</span>
+                                        <span>Nov 29 (Peak:$1.678)</span>
+                                    </div>
+                                </div>
+                                <div class="flex flex-wrap justify-between items-center pt-space-md border-t-0">
+                                    <div class="flex items-center gap-space-md">
+                                        <div class="flex items-center gap-space-xs">
+                                            <span class="bg-primary-container w-3 h-3 rounded"></span>
+                                            <span class="text-body-sm font-body-sm">Daily Turn Volume</span>
+                                        </div>
+                                        <div class="flex items-center gap-space-xs">
+                                            <span class="bg-secondary w-3 h-1 rounded"></span>
+                                            <span class="text-body-sm font-body-sm">Depth Liquidity (±2%)</span>
+                                        </div>
+                                    </div>
+                                    <span class="text-secondary text-metric-sm font-metric-sm font-bold">Slippage Average: 0.014%</span>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-space-md lg:col-span-5">
+                                <div class="bg-surface-container-low rounded-xl p-[16px] flex flex-col shadow-lg justify-between">
+                                    <div class="flex justify-between items-center mb-space-sm">
+                                        <div>
+                                            <h2 class="text-headline-sm font-headline-sm font-bold text-on-surface">Revenue vs Opex</h2>
+                                            <span class="text-body-sm font-body-sm text-on-surface-variant">Net Spread: +$1,120,400 USD</span>
+                                        </div>
+                                        <span class="bg-secondary-container/20 text-secondary text-metric-sm font-metric-sm font-bold rounded px-2 py-1">
+                                            60.8% Margin
+                                        </span>
+                                    </div>
+                                    <div class="flex flex-col gap-space-sm my-space-xs">
+                                        <div>
+                                            <div class="flex justify-between mb-1">
+                                                <span class="">Gross Fee Revenue</span>
+                                                <span class="text-secondary">$1,842,650</span>
+                                            </div>
+                                            <div class="w-full h-2.5 bg-surface-container rounded-full overflow-hidden">
+                                                <div class="bg-primary-container h-full w-[88%] rounded-full"></div>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="flex justify-between mb-1">
+                                                <span class="">Infra & Matching Engines</span>
+                                                <span class="text-on-surface-variant">$412,100</span>
+                                            </div>
+                                            <div class="w-full h-2.5 bg-surface-container rounded-full overflow-hidden">
+                                                <div class="bg-secondary h-full w-[24%] rounded-full"></div>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="flex justify-between mb-1">
+                                                <span class="">Custody & Insurance Fund</span>
+                                                <span class="text-on-surface-variant">$310,150</span>
+                                            </div>
+                                            <div class="w-full h-2.5 bg-surface-container rounded-full overflow-hidden">
+                                                <div class="bg-surface-bright h-full w-[13%]"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex justify-between pt-space-sm">
+                                        <span class="text-body-sm font-body-sm text-on-surface-variant">Audited by ChainSecurity</span>
+                                        <span class="text-body-sm font-body-sm text-secondary font-bold">EBITDA positive</span>
+                                    </div>
+                                </div>
+                                <div class="bg-surface-container-low rounded-xl p-[16px] flex flex-1 flex-col justify-between shadow-lg">
+                                    <div class="flex justify-between items-center">
+                                        <h3 class="text-headline-sm font-headline-sm font-bold text-on-surface">Vault Asset Breakdown</h3>
+                                        <span class="text-metric-sm font-metric-sm text-on-surface-variant">Total: $4.18B TVL</span>
+                                    </div>
+                                    <div class="flex items-center gap-5">
+                                        <div class="relative w-28 h-28 flex items-center flex-shrink-0 justify-between">
+                                            <svg class="w-full h-full -rotate-90" viewBox="0 0 100 100" >
+                                                <circle cx="50" cy="50" fill="transparent" r="38" stroke="#26241d"  stroke-width="12"></circle>
+                                                <circle cx="50" cy="50" fill="transparent" r="38" stroke="#d2bbff"  stroke-dasharray="105 133.76" stroke-dashoffset="-105" stroke-width="12"></circle>
+                                                <circle cx="50" cy="50" fill="transparent" r="38" stroke="#7bd0ff"  stroke-dasharray="38.2 200.5" stroke-dashoffset="-171.85" stroke-width="12"></circle>
+                                                <circle cx="50" cy="50" fill="transparent" r="38" stroke="#00a6e0"  stroke-dasharray="105 133.76" stroke-dashoffset="-265.15" stroke-width="12"></circle>
+                                            </svg>
+                                            <div class="absolute inset-0 flex flex-col justify-center items-center">
+                                                <span class="text-metric-sm font-metric-sm font-bold">B</span>
+                                                <span class="text-metric-sm font-metric-sm font-bold text-secondary">57.5%</span>
+                                            </div>
+                                        </div>
+                                        <div class="flex-1 min-w-0 grid grid-cols-2 gap-x-4 gap-y-2">
+                                            <div class="flex items-center gap-1">
+                                                <span class="w-2 h-2 rounded-full bg-[#00a6e0]"></span>
+                                                <span class="">B (57,5%)</span>
+                                            </div>
+                                            <div class="flex items-center gap-1">
+                                                <span class="w-2 h-2 rounded-full bg-[#D2BBFF]"></span>
+                                                <span class="">T (21,9%)</span>
+                                            </div>
+                                            <div class="flex items-center gap-1">
+                                                <span class="w-2 h-2 rounded-full bg-[#7BD0FF]"></span>
+                                                <span class="">C (20,6%)</span>
+                                            </div>
+                                            <div class="flex items-center gap-1">
+                                                <span class="w-2 h-2 rounded-full bg-[#26241d]"></span>
+                                                <span class="">X (23%)</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="grid grid-cols-1 lg:grid-cols-12 gap-space-md">
+                            <div class="bg-surface-container-low rounded-xl p-[16px] flex flex-col justify-between shadow-lg xl:col-span-8">
+                                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md mb-[16px]">
+                                    <div>
+                                        <div class="flex items-center gap-1">
+                                            <span class="material-symbols-outlined text-primary">gavel</span>
+                                            <h4 class="text-headline-sm font-headline-sm font-bold">High-Value Transaction Stream</h4>
+                                        </div>
+                                        <p class="text-body-sm font-body-sm text-on-surface-variant">Real-time settlement threshold > $100,000 equivalent</p>
+                                    </div>
+                                    <span class="text-label-caps font-label-caps bg-secondary-container/20 p-1 text-secondary">Auto-Settling</span>
+                                </div>
+                                <div class="overflow-x-auto">
+                                    <table class="w-full text-left font-body-sm text-body-sm">
+                                        <thead class="bg-surface-container text-on-surface-variant uppercase">
+                                            <tr>
+                                                <th class="py-2.5">TxID</th>
+                                                <th class="py-2.5">Trader / Entity</th>
+                                                <th class="py-2.5"> Type</th>
+                                                <th class="py-2.5"> Asset</th>
+                                                <th class="py-2.5"> Amount</th>
+                                                <th class="py-2.5"> Fee</th>
+                                                <th class="py-2.5"> Risk Score</th>
+                                                <th class="py-2.5"> Status</th>
+                                                <th class="py-2.5">	Action</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody class="divide-y-0 text-on-surface font-metric-sm">
+                                            <tr class="hover:bg-surface-container/60 transition-colors">
+                                                <td class="py-2.5 font-bold text-primary">#0x8f4d</td>
+                                                <td class="py-2.5 font-medium">Apex Liquidity Ltd</td>
+                                                <td class="py-2.5 font-medium"><span class="bg-surface-container px-2 py-1">WITHDRAWAL</span></td>
+                                                <td class="py-2.5 font-medium">B</td>
+                                                <td class="py-2.5 font-medium">$1,450,000	</td>
+                                                <td class="py-2.5 font-medium text-on-surface-variant">$25.00</td>
+                                                <td class="py-2.5 font-medium"><button class="bg-red-800 text-on-error-container rounded px-1.5 py-0.5">88 / High</button></td>
+                                                <td class="py-2.5"><button class="bg-red-800 text-on-error-container uppercase rounded px-1.5 py-0.5">Flagged</button></td>
+                                                <td class="py-2.5 "><button class="bg-primary-container font-medium px-2 py-1 text-on-primary rounded">Verify</button></td>
+                                            </tr>
+                                            <tr class="hover:bg-surface-container/60 transition-colors">
+                                                <td class="py-2.5 font-bold text-primary">#0x8f4d</td>
+                                                <td class="py-2.5 font-medium">Apex Liquidity Ltd</td>
+                                                <td class="py-2.5 font-medium"><span class="bg-surface-container px-2 py-1 rounded-lg">SPOT BUY</span></td>
+                                                <td class="py-2.5 font-medium">T</td>
+                                                <td class="py-2.5 font-medium">$1,450,000	</td>
+                                                <td class="py-2.5 font-medium text-on-surface-variant">$25.00</td>
+                                                <td class="py-2.5 font-medium">
+                                                    <span class="text-secondary bg-surface-container rounded px-2 py-1 ">04 / Safe</span>
+                                                </td>
+                                                <td class="py-2.5"><button class="bg-secondary-container/20 text-secondary uppercase rounded px-1.5 py-0.5">Executed</button></td>
+                                                <td class="py-2.5 "><button class="font-medium px-2 py-1 text-on-surface-variant hover:text-on-surface">View</button></td>
+                                            </tr>
+                                            <tr class="hover:bg-surface-container/60 transition-colors">
+                                                <td class="py-2.5 font-bold text-primary">#0x8f4d</td>
+                                                <td class="py-2.5 font-medium">Apex Liquidity Ltd</td>
+                                                <td class="py-2.5 "><span class="bg-red-900 text-on-error-container rounded px-2 py-1 font-medium">PERP CLOSE</span></td>
+                                                <td class="py-2.5 font-medium">C</td>
+                                                <td class="py-2.5 font-medium">$1,450,000	</td>
+                                                <td class="py-2.5 font-medium text-on-surface-variant">$25.00</td>
+                                                <td class="py-2.5 font-medium"><span class="text-secondary bg-surface-container rounded px-2 py-1">18 / Safe</span></td>
+                                                <td class="py-2.5"><button class="bg-secondary-container/20 text-secondary uppercase rounded px-1.5 py-0.5">Executed</button></td>
+                                                <td class="py-2.5 "><button class="font-medium px-2 py-1 text-on-surface-variant hover:text-on-surface">View</button></td>
+                                            </tr>
+                                            <tr class="hover:bg-surface-container/60 transition-colors">
+                                                <td class="py-2.5 font-bold text-primary">#0x8f4d</td>
+                                                <td class="py-2.5 font-medium">Apex Liquidity Ltd</td>
+                                                <td class="py-2.5 font-medium">WITHDRAWAL</td>
+                                                <td class="py-2.5 font-medium">B</td>
+                                                <td class="py-2.5 font-medium">$1,450,000	</td>
+                                                <td class="py-2.5 font-medium text-on-surface-variant">$25.00</td>
+                                                <td class="py-2.5 font-medium"><span class="bg-secondary-container/20 text-secondary rounded px-2 py-1">42 / Med</span></td>
+                                                <td class="py-2.5"><button class="bg-red-800 text-on-error-container uppercase rounded px-1.5 py-0.5">Pending</button></td>
+                                                <td class="py-2.5 "><button class="font-medium px-2 py-1 text-on-surface-variant hover:text-on-surface">Audit</button></td>
+                                            </tr>                                                                                                                                                                                                                          
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <div class="flex justify-between pt-[16px] text-body-sm font-body-sm">
+                                    <div class="text-on-surface-variant">Showing 4 of 1,842 high-value settlements</div>
+                                    <a href="" class="text-metric-sm font-metric-sm text-secondary font-bold hover:underline flex items-center gap-1">Full Ledger Browserarrow_forward
+                                        <span class="material-symbols-outlined ">arrow_forward</span>
+                                    </a>
+                                </div>                                
+                            </div>
+                            <div class="flex flex-col gap-space-md xl:col-span-4">
+                                <div class="bg-surface-container-low rounded-xl p-[16px] flex flex-col justify-between shadow-lg">
+                                    <div class="flex justify-between items-center pb-space-xs">
+                                        <div class="flex items-center gap-space-xs">
+                                            <span class="material-symbols-outlined text-error">shield_with_heart</span>
+                                            <h5 class="text-headline-sm font-headline-sm font-bold">Risk & KYC Queue</h5>
+                                        </div>
+                                        <span class="text-metric-sm font-metric-sm text-on-surface-variant">3 Urgent</span>
+                                    </div>
+                                    <div class="flex flex-col gap-space-sm my-space-xs text-body-sm font-body-sm">
+                                        <div class="bg-surface-container p-space-sm rounded-xl gap-space-sm flex items-start gap-space-sm">
+                                            <span class="material-symbols-outlined text-error">crisis_alert</span>
+                                            <div class="flex-1 min-w-0">
+                                                <div class="flex items-center justify-between mt-0.5">
+                                                    <span class="text-[13px] font-headline-sm font-bold text-on-surface">Velocity Breach: UID-88192</span>
+                                                    <span class="text-metric-sm font-metric-sm text-on-surface-variant">4m ago</span>
+                                                </div>
+                                                <p class="text-body-sm font-body-sm text-on-surface-variant line-clamp-1"> withdrawals in 120s from Tor exit relay (Nordics)</p>
+                                                <div class="flex gap-space-md mt-2">
+                                                    <button class="px-2 py-1 bg-error text-on-error rounded">Freeze Wallet</button>
+                                                    <button class="px-2 py-1 bg-surface-container-high rounded">Dismiss</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="bg-surface-container p-space-sm rounded-xl gap-space-sm flex items-start gap-space-sm">
+                                            <span class="material-symbols-outlined text-secondary">key_off</span>
+                                            <div class="flex-1 min-w-0">
+                                                <div class="flex items-center justify-between mt-0.5">
+                                                    <span class="text-[13px] font-headline-sm font-bold text-on-surface">5x 2FA Fails: VIP Institutional</span>
+                                                    <span class="text-metric-sm font-metric-sm text-on-surface-variant">19m ago</span>
+                                                </div>
+                                                <p class="text-body-sm font-body-sm text-on-surface-variant line-clamp-1">Account: prime_galaxy_cap (Tier 3 Verified)</p>
+                                                <div class="flex gap-space-md mt-2">
+                                                    <button class="px-2 py-1 bg-primary-container text-on-primary rounded">Manual Passcode Reset</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="bg-surface-container p-space-sm rounded-xl gap-space-sm flex items-start gap-space-sm">
+                                            <span class="material-symbols-outlined text-primary mt-0.5">verified_user</span>
+                                            <div class="flex-1 min-w-0">
+                                                <div class="flex items-center justify-between mt-0.5">
+                                                    <span class="text-[13px] font-headline-sm font-bold text-on-surface">VKYC Corporate: SwissFin AG</span>
+                                                    <span class="text-metric-sm font-metric-sm text-on-surface-variant">41m ago</span>
+                                                </div>
+                                                <p class="text-body-sm font-body-sm text-on-surface-variant line-clamp-1">Certificate of incumbency uploaded for approval</p>
+                                                <div class="flex gap-space-md mt-2">
+                                                    <button class="px-2 py-1 bg-surface-container-high text-on-surface rounded">Review Documents</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="bg-surface-container-low rounded-xl p-[16px] flex flex-col justify-between shadow-lg">
+                                    <div>
+                                        <div class="flex justify-between items-center">
+                                            <div class="flex items-center gap-space-xs">
+                                                <span class="material-symbols-outlined text-secondary">headset_mic</span>
+                                                <h6 class="text-headline-sm font-headline-sm font-bold">Support Escalations</h6>
+                                            </div>
+                                            <p class="text-body-sm font-body-sm text-secondary font-bold">5 Open Tickets</p>
+                                        </div>
+                                        <div class="flex flex-col gap-2 my-space-xs">
+                                            <div class="p-2 bg-surface-container rounded hover:bg-surface-bright flex items-center gap-space-xs">
+                                                <span class="bg-error-container py-1 px-0.5 rounded text-metric-sm font-metric-sm">#TK-4029 </span>
+                                                <span class="">SEPA deposit delay > 48 hours</span>
+                                            </div>
+                                            <div class="p-2 bg-surface-container rounded hover:bg-surface-bright flex items-center gap-space-xs">
+                                                <span class="bg-secondary-container/20 text-secondary py-1 px-0.5 rounded text-metric-sm font-metric-sm">#TK-4025</span>
+                                                <span class="">API WebSocket rate limit inquiry</span>
+                                            </div>
+                                            <div class="p-2 bg-surface-container rounded hover:bg-surface-bright flex items-center gap-space-xs">
+                                                <span class="bg-surface-container-highest text-on-surface-variant py-1 px-0.5 rounded text-metric-sm font-metric-sm">#TK-4025</span>
+                                                <span class="">Sub-account permission reconfiguration</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-body-sm font-body-sm text-on-surface-variant">SLA Compliance: 99.4%</span>
+                                        <span class="text-metric-sm font-metric-sm text-primary">Support Desk →</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <footer class="bg-surface-container-low p-space-md rounded-xl shadow-md flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant">
+                            <div class=" flex items-center gap-space-md">
+                                <div class="flex items-center gap-space-xs">
+                                    <span class="w-2 h-2 rounded-full bg-secondary"></span>
+                                    <span>Prague DC-01: Synced</span>
+                                </div>
+                                <div class="flex items-center gap-space-xs">
+                                    <span class="w-2 h-2 rounded-full bg-secondary"></span>
+                                    <span>Tokyo DC-02: Synced</span>
+                                </div>
+                                <div class="flex items-center gap-space-xs">
+                                    <span class="w-2 h-2 rounded-full bg-secondary"></span>
+                                    <span>AWS GovCloud Cold Signer: Armed</span>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-space-md text-metric-sm font-metric-sm">
+                                <span>Security Ledger Block: #19842109</span>
+                                <span>SOC2 Type II Active</span>
+                            </div>
+                        </footer>                            
+                    </div>               
                 </div>
             </div>
         </main>
     </div>
 </body>
-
 </html>
