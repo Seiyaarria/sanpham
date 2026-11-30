@@ -100,7 +100,6 @@ function handleLoginSubmit(event) {
         role: user.role
     }));
 
-    // Chuyển trang theo quyền
     if (user.role === "admin") {
         window.location.href = "./admin/dashboard.html";
     } 

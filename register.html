@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Crypto Coin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <style>
+        @layer base {
+            html,
+            body {
+                margin: 0;
+                padding: 0;
+            }
+            body {
+                overscroll-behavior: none;
+            }
+            main>:first-child {
+                margin-top: 0 !important; 
+            }
+            main>:last-child {
+                margin-bottom: 0 !important; 
+            }
+
+        }
+        ::-webkit-scrollbar{
+            display: none;
+        }
+    </style>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script id="tailwind-config">tailwind.config = { "darkMode": "class", "theme": { "extend": { "colors": { "on-tertiary-fixed-variant": "#2f2ebe", "background": "#10131a", "on-tertiary-fixed": "#07006c", "secondary-container": "#00a6e0", "tertiary-fixed": "#e1e0ff", "surface-container-high": "#272a31", "primary-container": "#7c3aed", "on-surface-variant": "#ccc3d8", "on-secondary-fixed": "#001e2c", "on-primary-container": "#ede0ff", "surface-tint": "#d2bbff", "surface-container-low": "#191c22", "on-error-container": "#ffdad6", "inverse-primary": "#732ee4", "secondary": "#7bd0ff", "surface": "#10131a", "on-error": "#690005", "tertiary-fixed-dim": "#c0c1ff", "tertiary-container": "#5254df", "surface-container-highest": "#32353c", "inverse-on-surface": "#2e3037", "on-secondary-fixed-variant": "#004c69", "primary": "#d2bbff", "on-background": "#e1e2eb", "on-secondary-container": "#00374d", "outline": "#958da1", "error-container": "#93000a", "on-tertiary": "#1000a9", "surface-container-lowest": "#0b0e14", "error": "#ffb4ab", "secondary-fixed-dim": "#7bd0ff", "on-primary-fixed-variant": "#5a00c6", "surface-dim": "#10131a", "inverse-surface": "#e1e2eb", "surface-variant": "#32353c", "on-tertiary-container": "#e5e3ff", "on-primary-fixed": "#25005a", "primary-fixed": "#eaddff", "surface-container": "#1d2026", "on-secondary": "#00354a", "outline-variant": "#4a4455", "on-surface": "#e1e2eb", "tertiary": "#c0c1ff", "primary-fixed-dim": "#d2bbff", "secondary-fixed": "#c4e7ff", "on-primary": "#3f008e", "surface-bright": "#363940" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-lg": "1.25rem", "space-sm": "0.5rem", "space-md": "0.75rem", "space-xs": "0.25rem", "gutter-desktop": "1rem", "margin-desktop": "2rem", "gutter": "0.75rem", "space-xl": "2rem", "margin": "1rem" }, "fontFamily": { "headline-sm": ["Inter"], "headline-xl-mobile": ["Inter"], "headline-lg-mobile": ["Inter"], "body-lg": ["Inter"], "metric-lg": ["JetBrains Mono"], "headline-xl": ["Inter"], "headline-md": ["Inter"], "metric-md": ["JetBrains Mono"], "body-md": ["Inter"], "label-caps": ["Inter"], "body-sm": ["Inter"], "headline-lg": ["Inter"], "metric-sm": ["JetBrains Mono"] }, "fontSize": { "headline-sm": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600" }], "headline-xl-mobile": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-lg-mobile": ["22px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "metric-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "metric-md": ["16px", { "lineHeight": "22px", "letterSpacing": "-0.01em", "fontWeight": "500" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "label-caps": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }], "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "metric-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0em", "fontWeight": "500" }] } } } };</script>
+
+</head>
+<body  class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col justify-between selection:bg-primary-container selection:text-on-primary-container">
+    <div class="fixed inset-0 pointer-events-none bg-[radial-gradient(ellipse_80%_50%_at_50%_-15%,rgba(124,58,237,0.18),rgba(16,19,26,0))] z-0"></div>
+    <div class="fixed inset-0 pointer-events-none opacity-20 bg-[linear-gradient(to_right,rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:32px_32px] z-0"></div>
+    <header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)] ">
+        <div class="h-16 w-full px-gutter-desktop max-w-7xl mx-auto flex items-center justify-between gap-space-md">
+            <div class="flex flex-col items-start gap-0.5">
+                <span class="font-headline-sm text-headline-sm text-on-surface tracking-tight uppercase leading-none">Crypto
+                    Planet
+                </span>
+                <span class="font-metric-sm text-metric-sm text-primary leading-none mt-1 tracking-wider">TRADER
+                    PORTAL
+                </span>
+            </div>
+            <div class="hidden md:flex items-center gap-space-sm bg-surface-container-lowest px-space-md py-1.5 rounded-full">
+                <span class="material-symbols-outlined text-secondary text-[16px]">verified_user</span>
+                <span class="font-metric-sm text-metric-sm text-on-surface-variant leading-none tracking-wider">NYC4 Gateway Online • 256-bit TLS</span>
+            </div>
+            <div class="flex items-center gap-space-sm">
+                <nav class="hidden lg:flex items-center bg-surface-container-low py-1 px-space-xs rounded-lg">
+                    <a class="hidden lg:flex px-space-sm py-1 font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-DEFAULT"
+                        data-path="market-overview" href="#">Market Overview
+                    </a>
+                    <a class="hidden lg:flex px-space-sm py-1 font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-DEFAULT"
+                        data-path="admin-portal" href="#">Admin Portal
+                    </a>
+                </nav>
+                <div class="flex items-center gap-space-xs bg-surface-container-low px-space-sm py-1 rounded-DEFAULT text-on-surface-variant hover:text-on-surface cursor-pointer">
+                    <span class="hidden material-symbols-outlined text-[16px]">language</span>
+                    <span class="font-metric-sm text-metric-sm">EN / USD</span>
+                    <span class=" hidden material-symbols-outlined text-[14px]">expand_more</span>
+                </div>
+                <a class="hidden sm:flex font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors px-space-xs py-1"
+                    data-path="support" href="#">Help &amp; Support
+                </a>
+                <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-on-primary text-[18px]">person</span>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="relative z-10 w-full pt-16 flex-1 flex flex-col items-center justify-center bg-transparent">
+        <div class="flex flex-col items-center justify-center w-full py-space-xl px-gutter-desktop">
+            <div class="w-full max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-stretch justify-center relative">
+                <div class="absolute -top-12 -left-12 w-96 h-96 rounded-full bg-primary-container/10 blur-3xl pointer-events-none -z-10"></div>
+                <div class="absolute -bottom-12 -right-12 w-96 h-96 rounded-full bg-secondary-container/10 blur-3xl pointer-events-none -z-10"></div>
+                <div class="flex flex-col justify-between p-space-xl backdrop-blur-md rounded-xl shadow-xl relative overflow-hidden lg:col-span-5">
+                    <div class="flex flex-col gap-space-lg relative z-10 ">
+                        <div class=" inline-flex items-center gap-space-xs self-start px-space-sm py-1 rounded-full bg-surface-container-high text-secondary">
+                            <span class="inline-block w-1.5 h-1.5 rounded-full bg-secondary shadow-sm"></span>
+                            <span class="font-label-caps text-label-caps tracking-widest  uppercase">Welcome to Crypto Planet</span>
+                        </div>
+                        <div class=" flex flex-col gap-space-xs">
+                            <h1 class="font-headline-lg text-headline-lg text-on-surface leading-tight tracking-tight">
+                                Institutional-Grade Infrastructure for Every Trader
+                            </h1>
+                            <p class="font-body-md text-body-md text-on-surface-variant">
+                                Execute low-latency digital asset orders on deeply liquid, deterministic order books backed by cryptographic solvency proofs.
+                            </p>
+                        </div>
+                        <div class="flex flex-col gap-space-md">
+                            <div class="bg-surface-container/60 p-space-md rounded-lg hover:bg-surface-container-high transition-colors ">
+                                <div class="flex items-center justify-between">
+                                    <div class="flex items-center">
+                                        <span class="material-symbols-outlined text-primary">bolt</span>
+                                        <span class="font-headline-sm text-headline-sm text-on-surface">Retail Pro Trader</span>
+                                    </div>
+                                    <span class="">Tier 1</span>
+                                </div>
+                                <div class="grid grid-cols-2 gap-space-sm my-space-xs">
+                                    <div class="bg-surface-container-lowest p-space-xs rounded-lg">
+                                        <span class="text-label-caps font-label-caps block text-on-surface-variant">MAKER / TAKER</span>
+                                        <span class="text-metric-md font-metric-md font-bold text-secondary">0.075% / 0.095%</span>
+                                    </div>
+                                    <div class="bg-surface-container-lowest p-space-xs rounded-lg">
+                                        <span class="text-label-caps font-label-caps text-on-surface-variant block">DAILY WITHDRAWAL</span>
+                                        <span class="text-metric-md font-metric-md font-bold">Up to $100,000</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-space-xs">
+                                    <span class="material-symbols-outlined text-on-surface-variant text-[15px]">check</span>
+                                    <span class="text-body-sm font-body-sm text-on-surface-variant">25% fee reduction when staking native $CPT tokens</span>
+                                </div>
+                                <div class="flex items-center gap-space-xs">
+                                    <span class="material-symbols-outlined text-on-surface-variant text-[15px]">check</span>
+                                    <span class="text-body-sm font-body-sm text-on-surface-variant">Sub-3ms order dispatch with standard WebSocket stream</span>
+                                </div>
+                            </div>
+                            <div class="bg-surface-container/60 p-space-md rounded-lg hover:bg-surface-container-high transition-colors">
+                                <div class="flex justify-between items-center p-1">
+                                    <div class="flex itmes-center gap-space-xs">
+                                        <span class="material-symbols-outlined text-on-surface ">diamond</span>
+                                        <span class="font-headline-sm text-headline-sm text-on-surface">Institutional MM & VIP</span>
+                                    </div>
+                                    <span class="text-body-md font-body-md text-on-surface-variant bg-primary-container px-1.5 py-0.5 rounded-2xl font-bold">
+                                        Selected Target
+                                    </span>
+                                </div>
+                                <div>
+                                    <div class="grid grid-cols-2 gap-space-sm my-space-xs">
+                                        <div class="bg-surface-container-lowest p-space-xs rounded-lg">
+                                            <span class="text-label-caps font-label-caps block text-on-surface-variant">MAKER REBATE</span>
+                                            <span class="text-metric-md font-metric-md font-bold text-secondary">0.075% / 0.095%</span>
+                                        </div>
+                                        <div class="bg-surface-container-lowest p-space-xs rounded-lg">
+                                            <span class="text-label-caps font-label-caps text-on-surface-variant block">DAILY WITHDRAWAL</span>
+                                            <span class="text-metric-md font-metric-md font-bold">Up to $100,000</span>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-space-xs py-0.5">
+                                        <span class="material-symbols-outlined text-secondary text-[15px]">verified</span>
+                                        <span class="text-body-sm font-body-sm">Co-location access at Equinix NY4 & LD4 colos</span>
+                                    </div> 
+                                    <div class="flex items-center gap-space-xs">
+                                        <span class="material-symbols-outlined text-secondary text-[15px]">verified</span>
+                                        <span class="text-body-sm font-body-sm">Dedicated Relationship Director & Dark Pool OTC routing</span>
+                                    </div>
+                                </div>                                   
+                            </div>
+                            <div class="bg-surface-container/60 p-space-md rounded-lg hover:bg-surface-container-high transition-colors">
+                                <div class="flex justify-between items-center">
+                                    <div class="flex items-center gap-space-xs">
+                                        <span class="material-symbols-outlined text-[15px]">verified_user</span>
+                                        <span class="">Cryptographic Solvency & Custody</span>
+                                    </div>
+                                    <span class="text-body-md font-body-md text-secondary font-bold ">104.2% Backed</span>
+                                </div>
+                                <div class="grid grid-cols-3 pt-1.5 gap-1.5">
+                                    <div class="bg-surface-container items-center flex flex-col">
+                                        <span class="material-symbols-outlined text-[20px] text-primary">lock</span>
+                                        <span class="text-metric-sm font-metric-sm font-bold">Fireblocks</span>
+                                        <span class="text-metric-sm font-metric-sm text-on-surface-variant">MPC VAULT</span>
+                                    </div>
+                                    <div class="bg-surface-container items-center flex flex-col">
+                                        <span class="material-symbols-outlined text-[20px] text-secondary">account_tree</span>
+                                        <span class="text-metric-sm font-metric-sm font-bold">Merkle Tree</span>
+                                        <span class="text-metric-sm font-metric-sm text-on-surface-variant">PROOF OF RES.</span>
+                                    </div>
+                                    <div class="bg-surface-container items-center flex flex-col">
+                                        <span class="material-symbols-outlined text-[20px] text-primary">policy</span>
+                                        <span class="text-metric-sm font-metric-sm">SOC-2 Type II</span>
+                                        <span class="text-metric-sm font-metric-sm text-on-surface-variant">AUDITED</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-surface-container-low rounded-lg mt-2.5">
+                        <div class="flex items-center gap-2">
+                            <div class="bg-primary-container/30 w-12 h-12 flex items-center justify-center rounded-xl shrink-0">
+                                <span class="material-symbols-outlined text-[26px]">redeem</span>
+                            </div>
+                            <div class="flex flex-col">
+                                <div class="flex items-center gap-1">
+                                    <span class="text-metric-md font-metric-md font-bold">Summer Spot Splash</span>
+                                    <span class="bg-primary-container rounded px-1 text-body-md font-body-md text-surface-container-variant">ACTIVE</span>
+                                </div>
+                                <span class="text-body-sm font-body-sm font-bold">Claim up to $500 fee rebate voucher upon Tier 1 verification.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="backdrop-blur-md rounded-xl shadow-xl relative overflow-hidden min-w-0 lg:col-span-7 p-space-xl">
+                    <div class="flex flex-col gap-space-md pb-space-md">
+                        <div class="grid grid-cols-3 items-center gap-space-md">
+                            <div class="flex flex-col gap-1">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-metric-sm font-metric-sm text-primary flex items-center gap-1">
+                                        <span class="w-4 h-4 rounded-full bg-primary text-on-primary flex items-center justify-center text-[10px] font-bold">1</span>Credentials
+                                    </span>
+                                    <span class="text-label-caps font-label-caps text-primary">ACTIVE</span>
+                                </div>
+                                <div class="bg-primary-container h-1 rounded-full"></div>
+                            </div>
+                            <div class="flex flex-col gap-1">
+                                <div class="flex items-center justify-between">
+                                    <span class="flex items-center gap-1 text-metric-sm font-metric-sm">
+                                        <span class="w-4 h-4 rounded-full bg-surface-container text-outline font-metric-sm flex items-center justify-center text-[10px]">2</span>
+                                        2FA Vault
+                                    </span>
+                                </div>
+                                <div class="bg-surface-container h-1 rounded-full"></div>
+                            </div>
+                            <div class="flex flex-col gap-1">
+                                <div class="flex items-center justify-between">
+                                    <span class="flex items-center gap-1 text-metric-sm font-metric-sm">
+                                        <span class="w-4 h-4 rounded-full bg-surface-container text-outline font-metric-sm flex items-center justify-center text-[10px]">3</span>Identity KYC
+                                    </span>
+                                </div>
+                                <div class="bg-surface-container h-1 rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-0.5 pt-space-xs">
+                            <h1 class="text-headline-md font-headline-md">Create Your Trader Account</h1>
+                            <span class="text-body-sm font-body-sm text-on-surface-variant">Select account entity and enter your secure access credentials.</span>
+                        </div>
+                        <div class="grid grid-cols-2 rounded-lg gap-1 bg-surface-container-lowest/80 p-1">
+                            <button class="flex items-center justify-center gap-space-xs py-2 rounded-DEFAULT bg-surface-container-high text-on-surface font-body-sm text-body-sm transition-all shadow-sm">
+                                <span class="material-symbols-outlined text-[18px] text-secondary">person</span>
+                                <span>Individual Trader</span>
+                            </button>
+                            <button class="flex items-center justify-center gap-space-xs py-2 rounded-DEFAULT bg-transparent text-outline text-body-sm font-body-sm hover:text-on-surface transition-all">
+                                <span class="material-symbols-outlined text-[18px]">corporate_fare</span>
+                                <span>Corporate / Institutional</span>
+                            </button>
+                        </div>
+                        <div class="bg-surface-container p-space-sm rounded-lg flex items-start gap-space-xs hidden ">
+                            <span class="material-symbols-outlined text-secondary text-[18px]"></span>
+                            <span class="text-body-sm font-body-sm text-on-surface-variant">
+                                Corporate onboarding requires Legal Entity Identifier (LEI), Certificate of Incorporation, and Ultimate Beneficial Owner (UBO) records during KYC.
+                            </span>
+                        </div>
+                        <form class="flex flex-col gap-[16px]">
+                            <div class="">
+                                <label class="flex items-center justify-between" for="">
+                                    <span class="text-body-sm font-metric-sm text-on-surface-variant">FULL LEGAL NAME</span>
+                                    <span class="text-body-sm font-body-sm text-on-surface-variant">AS PRINTED ON PASSPORT / ID</span>
+                                </label>
+                                <div class="pt-1.5 flex items-center">
+                                    <span class="absolute material-symbols-outlined text-[15px] text-on-surface-variant pl-1.5">badge</span>
+                                    <input placeholder="e.g. Sara Avance" type="text" 
+                                    class="w-full h-10 bg-surface-container-lowest/80 pl-6 text-body-md font-body-sm text-on-surface-variant focus:outline-none focus:ring-1 focus:ring-secondary">
+                                </div>
+                            </div>
+                            <div class=" ">
+                                <label class="flex items-center justify-between" for="">
+                                    <span class="text-body-sm font-metric-sm text-on-surface-variant">CORPORATE OR PERSONAL EMAIL</span>
+                                </label>
+                                <div class="pt-1.5 flex items-center">
+                                    <span class="absolute material-symbols-outlined text-[15px] text-on-surface-variant pl-1.5">mail</span>
+                                    <input placeholder="name@yahool.com" type="email" 
+                                    class="w-full h-10 bg-surface-container-lowest/80 pl-6 text-body-md font-body-sm text-on-surface-variant focus:outline-none focus:ring-1 focus:ring-secondary">
+                                </div>
+                            </div>
+                            <div class="">
+                                <label class="flex items-center justify-between" for="">
+                                    <span class="text-body-sm font-body-sm text-on-surface-variant">MASTER TRADER PASSWORD</span>
+                                    <span class="text-body-sm font-body-sm text-on-surface-variant text-secondary">STRONG — 96/100</span>
+                                </label>
+                                <div class="pt-1.5 flex items-center">
+                                    <span class="absolute material-symbols-outlined text-[15px] text-on-surface-variant pl-1.5">key</span>
+                                    <input placeholder="*********" type="password" 
+                                    class="w-full h-10 bg-surface-container-lowest/80 pl-6 text-body-md font-body-sm text-on-surface-variant focus:outline-none focus:ring-1 focus:ring-secondary">
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="relative z-10 w-full bg-surface-container-lowest/80 backdrop-blur-md py-space-md shadow-[0_-1px_8px_rgba(0,0,0,0.4)]">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-space-md px-gutter-desktop max-w-7xl mx-auto">
+            <div class=" flex items-center gap-space-xs font-metric-sm text-metric-sm text-on-surface-variant text-metric-sm">
+                <span class="material-symbols-outlined text-primary text-[16px]">security</span>
+                <span>ISO/IEC 27001 &amp; SOC-2 Type II Certified Vault Protocol</span>
+            </div>
+            <nav class="flex flex-wrap items-center justify-center gap-space-md">
+                <a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Privacy Policy</a>
+                <a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Terms of Service</a>
+                <a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Security Verification</a>
+                <a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Risk Disclosure</a> 
+            </nav>
+            <div class="flex items-center gap-space-sm font-metric-sm text-metric-sm text-on-surface-variant">
+                <span class="material-symbols-outlined text-primary text-[16px]">copyright</span>
+                <span class="font-metric-sm text-metric-sm text-outline">2026 Crypto Planet, Inc. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+</html>
