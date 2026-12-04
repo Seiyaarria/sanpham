@@ -242,7 +242,7 @@
                                 Corporate onboarding requires Legal Entity Identifier (LEI), Certificate of Incorporation, and Ultimate Beneficial Owner (UBO) records during KYC.
                             </span>
                         </div>
-                        <form class="flex flex-col gap-[16px]">
+                        <form class="flex flex-col gap-[16px]" onsubmit="handleRegisterSubmit(event)">
                             <div class="flex flex-col gap-1">
                                 <label class="flex items-center justify-between">
                                     <span class="text-body-sm font-metric-sm text-on-surface-variant">FULL LEGAL NAME</span>
@@ -250,7 +250,7 @@
                                 </label>
                                 <div class="pt-1.5 flex items-center">
                                     <span class="absolute material-symbols-outlined text-[15px] text-on-surface-variant pl-1.5">badge</span>
-                                    <input placeholder="e.g. Sara Avance" type="text" 
+                                    <input placeholder="e.g. Sara Avance" type="text" id="register-name" name="name" required
                                     class="w-full h-10 bg-surface-container-lowest/80 pl-6 text-body-md font-body-sm text-on-surface-variant focus:outline-none focus:ring-1 focus:ring-secondary">
                                 </div>
                             </div>
@@ -260,7 +260,7 @@
                                 </label>
                                 <div class="pt-1.5 flex items-center">
                                     <span class="absolute material-symbols-outlined text-[15px] text-on-surface-variant pl-1.5">mail</span>
-                                    <input placeholder="name@yahool.com" type="email" 
+                                    <input placeholder="name@yahool.com" type="email" id="register-email" name="email" required
                                     class="w-full h-10 bg-surface-container-lowest/80 pl-6 text-body-md font-body-sm text-on-surface-variant focus:outline-none focus:ring-1 focus:ring-secondary">
                                 </div>
                             </div>
@@ -271,7 +271,7 @@
                                 </label>
                                 <div class="pt-1.5 flex items-center">
                                     <span class="absolute material-symbols-outlined text-[15px] text-on-surface-variant pl-1.5">key</span>
-                                    <input placeholder="*********" type="password" 
+                                    <input placeholder="*********" type="password" id="register-password" name="password" required
                                     class="w-full h-10 bg-surface-container-lowest/80 pl-6 text-body-md font-body-sm text-on-surface-variant focus:outline-none focus:ring-1 focus:ring-secondary">
                                 </div>
                                 <div class="w-full h-1.5 bg-surface-container-lowest/80 rounded-full mt-1.5 overflow-hidden">
@@ -295,6 +295,12 @@
                                         <span class="">Symbol (!@#$)</span>
                                     </div>
                                 </div>
+                            </div>
+                            <div class="flex flex-col gap-1">
+                                <label class="text-label-caps font-label-caps text-on-surface-variant">ACCOUNT TYPE</label>
+                                <select id="register-role" name="role" required class="w-full h-10 px-3 bg-surface-container-lowest text-metric-md font-metric-md focus:outline-none rounded-DEFAULT">
+                                <option value="trader">Trader</option>
+                                <option value="viewer">Viewer</option></select>
                             </div>
                             <div class="grid grid-cols-2 gap-space-sm">
                                 <div class="flex flex-col gap-1">
@@ -323,7 +329,7 @@
                             </div>
                             <div class="flex flex-col gap-1">
                                 <label class="flex items-start gap-0.5 cursor-pointer select-none">
-                                    <input type="checkbox" class="mt-1 w-4 h-4 rounded bg-surface-container-lowest/80 accent-primary cursor-pointer shrink-0">
+                                    <input type="checkbox" required class="mt-1 w-4 h-4 rounded bg-surface-container-lowest/80 accent-primary cursor-pointer shrink-0">
                                     <span class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">
                                         I certify that I am at least 18 years old, fully authorized to trade digital
                                         assets, and not a citizen or tax resident of restricted OFAC or FATF
@@ -331,7 +337,7 @@
                                     </span>
                                 </label>
                                 <label class="flex items-start gap-0.5 cursor-pointer select-none">
-                                    <input type="checkbox" class="mt-1 w-4 h-4 rounded bg-surface-container-lowest/80 accent-primary cursor-pointer shrink-0">
+                                    <input type="checkbox" required class="mt-1 w-4 h-4 rounded bg-surface-container-lowest/80 accent-primary cursor-pointer shrink-0">
                                     <span class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">
                                         I acknowledge and accept the
                                         <a href="#" class="text-secondary">Terms of Service,</a>
@@ -340,13 +346,13 @@
                                     </span>
                                 </label>
                             </div>
-                            <button class="w-full py-2.5 bg-primary-container font-headline-md text-headline-md rounded-xl hover:brightness-110 transition-colors">
+                            <button type="submit" class="w-full py-2.5 bg-primary-container font-headline-md text-headline-md rounded-xl hover:brightness-110 transition-colors">
                                 Create Account &amp; Proceed to 2FA Setup
                             </button>
                             <div class="flex items-center justify-center gap-space-xs pt-space-md">
                                 <span class="font-body-sm text-body-sm text-on-surface-variant">
                                     Already registered on Crypto Planet?
-                                    <a href="" class="text-secondary hover:underline font-bold">Log In to Trader Gateway</a>
+                                    <a href="./login.html" class="text-secondary hover:underline font-bold">Log In to Trader Gateway</a>
                                 </span>
                             </div>
                             <div class="flex items-center justify-center gap-space-xs pt-space-md bg-surface-container-lowest/80 p-space-sm rounded-lg">

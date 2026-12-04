@@ -61,52 +61,110 @@
             }, 2500);
         }, 1500);
     }
-    
 function handleLoginSubmit(event) {
     event.preventDefault();
+
     const email = document.getElementById("trader-id").value.trim();
     const password = document.getElementById("trader-password").value;
 
-    const users = [
-        {
-            email: "admin@cryptoplanet.com",
-            password: "admin123",
-            role: "admin"
-        },
-        {
-            email: "trader@cryptoplanet.com",
-            password: "trader123",
-            role: "trader"
-        },
-        {
-            email: "viewer@cryptoplanet.com",
-            password: "viewer123",
-            role: "viewer"
-        }
-    ];
+    // Tài khoản Admin mặc định
+    const admin = {
+        email: "admin@cryptoplanet.com",
+        password: "admin123",
+        role: "admin"
+    };
 
-    const user = users.find(u =>
-        u.email.toLowerCase() === email.toLowerCase() &&
-        u.password === password
-    );
+    let user = null;
 
+    // Kiểm tra tài khoản Admin
+    if (
+        email.toLowerCase() === admin.email &&
+        password === admin.password
+    ) {
+        user = admin;
+    } else {
+        // Kiểm tra tài khoản Trader / Viewer đã đăng ký
+        const users = JSON.parse(
+            localStorage.getItem("registeredUsers") || "[]"
+        );
+
+        user = users.find(u =>
+            u.email.toLowerCase() === email.toLowerCase() &&
+            u.password === password
+        );
+    }
+
+    // Nếu không tìm thấy tài khoản
     if (!user) {
         alert("Email hoặc mật khẩu không chính xác!");
         return;
     }
 
+    // Lưu thông tin người đăng nhập
     sessionStorage.setItem("currentUser", JSON.stringify({
         email: user.email,
         role: user.role
     }));
 
+    // Chuyển đến giao diện theo vai trò
     if (user.role === "admin") {
         window.location.href = "./admin/dashboard.html";
-    } 
-    else if (user.role === "trader") {
+    } else if (user.role === "trader") {
         window.location.href = "./trader/dashboard.html";
-    } 
-    else if (user.role === "viewer") {
+    } else if (user.role === "viewer") {
         window.location.href = "./viewer/dashboard.html";
     }
+}
+// Đăng ký tài khoản Trader / Viewer
+function handleRegisterSubmit(event) {
+    event.preventDefault();
+    const name = document.getElementById("register-name").value.trim();
+    const email = document.getElementById("register-email").value.trim();
+    const password = document.getElementById("register-password").value;
+    const role = document.getElementById("register-role").value;
+
+    if (!name || !email || !password) {
+        alert("Vui lòng nhập đầy đủ thông tin!");
+        return;
+    }
+
+    if (role !== "trader" && role !== "viewer") {
+        alert("Vai trò không hợp lệ!");
+        return;
+    }
+
+    const users = JSON.parse(
+        localStorage.getItem("registeredUsers") || "[]"
+    );
+
+    // Không cho phép đăng ký email Admin
+    if (email.toLowerCase() === "admin@cryptoplanet.com") {
+        alert("Email này không được phép đăng ký!");
+        return;
+    }
+
+    // Kiểm tra email đã tồn tại
+    const exists = users.some(user =>
+        user.email.toLowerCase() === email.toLowerCase()
+    );
+
+    if (exists) {
+        alert("Email này đã được đăng ký!");
+        return;
+    }
+
+    // Tạo tài khoản mới
+    const newUser = {
+        name: name,
+        email: email,
+        password: password,
+        role: role
+    };
+    users.push(newUser);
+    localStorage.setItem(
+        "registeredUsers",
+        JSON.stringify(users)
+    );
+    alert("Đăng ký tài khoản thành công!");
+    window.location.href = "./login.html";
 }
